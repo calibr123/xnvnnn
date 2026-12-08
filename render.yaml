@@ -1,0 +1,41 @@
+# Render Blueprint: one Docker web service running the panel and its collector.
+# Secrets are marked sync:false - Render asks for them in the dashboard and keeps
+# them out of git.
+services:
+  - type: web
+    name: panel
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: API_SECRET
+        sync: false
+      # Fill after the first deploy: https://<service>.onrender.com
+      - key: C2_PUBLIC_URL
+        sync: false
+      - key: OPEN_ACCESS
+        value: "0"
+      - key: SERVER_HOST
+        value: "0.0.0.0"
+      # Render injects PORT and routes to it; the panel binds it.
+      - key: PORT
+        value: "10000"
+      - key: SERVER_PORT
+        value: "10000"
+      - key: WORK_DIR
+        value: "./data"
+      - key: GRABBER_EXE
+        value: "./payload/grabber.exe"
+      - key: STUB_EXE
+        value: "./payload/stub.exe"
+      - key: UPLOAD_LIMIT_MB
+        value: "45"
+      - key: BOT_API_BASE
+        value: ""

@@ -1,0 +1,13 @@
+services:
+  panel:
+    build: .
+    image: panel:latest
+    container_name: panel
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data:/app/data
+    # 300 MB covers the panel + zip packing; bump only if you hit OOM.
+    mem_limit: 512m

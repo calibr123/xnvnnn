@@ -1,0 +1,14 @@
+2026-12-08 00:27:08,380 INFO collector: collector listening on 0.0.0.0:8080, c2=https://desktop-udekt1k.tail6ae1ed.ts.net, limit=45 MB
+2026-12-08 00:27:09,258 INFO aiogram.dispatcher: Start polling
+2026-12-08 00:27:09,358 INFO aiogram.dispatcher: Run polling for bot @stealcryptobuildbot id=9030450320 - 'Phi🎣'
+2026-12-08 00:27:11,554 INFO aiogram.event: Update id=550659088 is handled. Duration 969 ms by bot id=9030450320
+2026-12-08 00:27:30,880 INFO aiogram.event: Update id=550659089 is handled. Duration 17344 ms by bot id=9030450320
+2026-12-08 17:33:27,099 INFO collector: collector listening on 0.0.0.0:8080, c2=https://desktop-udekt1k.tail6ae1ed.ts.net, limit=45 MB
+2026-12-08 17:33:27,556 INFO aiogram.dispatcher: Start polling
+2026-12-08 17:33:27,631 INFO aiogram.dispatcher: Run polling for bot @stealcryptobuildbot id=9030450320 - 'Phi🎣'
+2026-12-08 17:33:28,317 INFO aiogram.event: Update id=550659396 is handled. Duration 594 ms by bot id=9030450320
+2026-12-08 17:33:35,859 INFO aiogram.event: Update id=550659397 is handled. Duration 218 ms by bot id=9030450320
+2026-12-08 17:33:48,001 INFO aiogram.event: Update id=550659398 is handled. Duration 265 ms by bot id=9030450320
+2026-12-08 17:33:56,361 INFO aiogram.event: Update id=550659399 is handled. Duration 218 ms by bot id=9030450320
+2026-12-08 17:33:59,137 INFO aiogram.event: Update id=550659400 is handled. Duration 218 ms by bot id=9030450320
+2026-12-08 17:34:40,381 INFO aiogram.event: Update id=550659401 is handled. Duration 561 ms by bot id=9030450320

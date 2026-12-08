@@ -1,0 +1,14 @@
+.venv
+__pycache__
+*.pyc
+.git
+.gitignore
+.env
+data
+*.zip
+*.log
+tests_offline.py
+README.md
+docker-compose.yml
+deploy
+# payload/*.exe must stay in the context: the image needs them to build payloads.
